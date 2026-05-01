@@ -1,0 +1,775 @@
+/* General Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    color: #333;
+    background-color: #f9f9f9;
+    margin: 0;
+    padding: 0;
+}
+
+/* Header Styling */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+    background: rgba(255, 255, 255, 0.8);
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 100;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+header .logo img {
+    height: 65px;
+}
+
+/*this is i am adding*/
+header nav {
+    margin-left: auto;
+}
+
+
+header nav ul {
+    display: flex;
+    list-style: none;
+    gap: 0px;
+    padding: 0;
+    margin: 0;
+}
+
+header nav ul::-webkit-scrollbar {
+    height: 5px; /* Customize scrollbar height */
+}
+
+header nav ul::-webkit-scrollbar-thumb {
+    background-color: #7b2cbf;
+    border-radius: 5px;
+}
+header nav ul li {
+    display: flex;
+    align-items: center;
+    margin: 0; /* Remove margin around list items */
+}
+
+header nav ul li:not(:last-child)::after {
+    content: "|"; /* Add the | between links */
+    margin-left: 5px; /* Adjust space between link and | */
+    margin-right: 5px; /* Adjust space after | */
+    color: #1a1010; /* Optional: Change the | color */
+}
+
+header nav ul li a {
+    text-decoration: none;
+    font-weight: bold;
+    color: #333;
+    font-size: 12px; /* Adjust font size */
+    padding: 0; /* Remove extra padding */
+    transition: color 0.3s;
+}
+
+header nav ul li a:hover {
+    color: #7b2cbf;
+}
+@media (max-width: 768px) {
+    header nav ul {
+        display: none; /* Hide navigation links */
+    }
+
+    .menu-toggle {
+        display: block; /* Show the hamburger icon */
+        font-size: 12px;
+        cursor: pointer;
+    }
+}
+.search-container {
+    position: absolute; /* Make it independent of flexbox alignment */
+    left: 50%; /* Move it horizontally to the center */
+    transform: translateX(-50%); /* Center it exactly */
+    width: 100%;
+    max-width: 400px;
+}
+
+  form {
+    display: flex;
+  }
+  
+  .search-input {
+    width: 100%;
+    padding: 10px 15px;
+    border: 2px solid #140f0f;
+    border-radius: 5px 0 0 5px;
+    font-size: 16px;
+    outline: none;
+    transition: border-color 0.3s;
+  }
+  
+  .search-input:focus {
+    border-color: #101012; /* Add a highlight color */
+  }
+  
+  .search-button {
+    background-color: #0b0909;
+    border: none;
+    padding: 10px 15px;
+    color: rgb(248, 239, 239);
+    font-size: 16px;
+    border-radius: 0 5px 5px 0;
+    cursor: pointer;
+    transition: background-color 0.3s;
+  }
+  
+  .search-button:hover {
+    background-color: #8d58b5;
+  }
+
+/* Main Section */
+/* Background Styling */
+.main-section {
+    position: relative;
+    height: 100vh;
+    background: url('pics/background.jpg') no-repeat center center/cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    text-align: center;
+}
+
+.main-section .images {
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 2rem;
+}
+
+.main-section .images img {
+    padding-top: 1rem;
+    width: 290px;
+    height: 320px;
+    transition: transform 0.3s;
+}
+
+.main-section .images img:hover {
+    transform: scale(1.1);
+}
+.main-section .content {
+    background-color: rgb(230, 233, 235); /* Light grey background */
+    color: #0b0909; /* Text color */
+    padding: 5px 8px; /* Smaller padding (adjust as needed) */
+    border-radius: 8px; /* Optional: Add rounded corners for a softer look */
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1); /* Optional: Add a subtle shadow */
+}
+.main-section .book-now {
+    background-color: #9c4ce1;
+    color: #070606;
+    padding: 0.8rem 2rem;
+    font-size: 1rem;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    margin-top: 1rem; /* Add space above the button */
+}
+
+.main-section .book-now:hover {
+    background-color: #5a1e91;
+}
+
+/*
+
+
+*/
+/* General Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    color: #333;
+    background-color: #f9f9f9;
+    margin: 0;
+    padding: 0;
+}
+
+/* Header Styling */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+    background: rgba(255, 255, 255, 0.8);
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 100;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+header .logo img {
+    height: 65px;
+}
+
+/*this is i am adding*/
+header nav {
+    margin-left: auto;
+}
+
+
+header nav ul {
+    display: flex;
+    list-style: none;
+    gap: 0px;
+    padding: 0;
+    margin: 0;
+}
+
+header nav ul::-webkit-scrollbar {
+    height: 5px; /* Customize scrollbar height */
+}
+
+header nav ul::-webkit-scrollbar-thumb {
+    background-color: #7b2cbf;
+    border-radius: 5px;
+}
+header nav ul li {
+    display: flex;
+    align-items: center;
+    margin: 0; /* Remove margin around list items */
+}
+
+header nav ul li:not(:last-child)::after {
+    content: "|"; /* Add the | between links */
+    margin-left: 5px; /* Adjust space between link and | */
+    margin-right: 5px; /* Adjust space after | */
+    color: #1a1010; /* Optional: Change the | color */
+}
+
+header nav ul li a {
+    text-decoration: none;
+    font-weight: bold;
+    color: #333;
+    font-size: 12px; /* Adjust font size */
+    padding: 0; /* Remove extra padding */
+    transition: color 0.3s;
+}
+
+header nav ul li a:hover {
+    color: #7b2cbf;
+}
+@media (max-width: 768px) {
+    header nav ul {
+        display: none; /* Hide navigation links */
+    }
+
+    .menu-toggle {
+        display: block; /* Show the hamburger icon */
+        font-size: 12px;
+        cursor: pointer;
+    }
+}
+.search-container {
+    position: absolute; /* Make it independent of flexbox alignment */
+    left: 50%; /* Move it horizontally to the center */
+    transform: translateX(-50%); /* Center it exactly */
+    width: 100%;
+    max-width: 400px;
+}
+
+  form {
+    display: flex;
+  }
+  
+  .search-input {
+    width: 100%;
+    padding: 10px 15px;
+    border: 2px solid #140f0f;
+    border-radius: 5px 0 0 5px;
+    font-size: 16px;
+    outline: none;
+    transition: border-color 0.3s;
+  }
+  
+  .search-input:focus {
+    border-color: #101012; /* Add a highlight color */
+  }
+  
+  .search-button {
+    background-color: #0b0909;
+    border: none;
+    padding: 10px 15px;
+    color: rgb(248, 239, 239);
+    font-size: 16px;
+    border-radius: 0 5px 5px 0;
+    cursor: pointer;
+    transition: background-color 0.3s;
+  }
+  
+  .search-button:hover {
+    background-color: #8d58b5;
+  }
+
+/* Main Section */
+/* Background Styling */
+.main-section {
+    position: relative;
+    height: 100vh;
+    background: url('pics/background.jpg') no-repeat center center/cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    text-align: center;
+}
+
+.main-section .images {
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 2rem;
+}
+
+.main-section .images img {
+    padding-top: 1rem;
+    width: 290px;
+    height: 320px;
+    transition: transform 0.3s;
+}
+
+.main-section .images img:hover {
+    transform: scale(1.1);
+}
+.main-section .content {
+    background-color: rgb(230, 233, 235); /* Light grey background */
+    color: #0b0909; /* Text color */
+    padding: 5px 8px; /* Smaller padding (adjust as needed) */
+    border-radius: 8px; /* Optional: Add rounded corners for a softer look */
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1); /* Optional: Add a subtle shadow */
+}
+.main-section .book-now {
+    background-color: #9c4ce1;
+    color: #070606;
+    padding: 0.8rem 2rem;
+    font-size: 1rem;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    margin-top: 1rem; /* Add space above the button */
+}
+
+.main-section .book-now:hover {
+    background-color: #5a1e91;
+}
+
+/*
+
+
+*/
+/* Nail Shapes Section */
+.nail-shapes {
+    padding: 2rem 1rem;
+    text-align: left; /* Align text to the left */
+    margin-left: 20px; /* Add space from the left edge */
+}
+
+
+.nail-shapes h2 {
+    font-size: 2rem;
+    color: #0a080b;
+    margin-bottom: 1rem;
+    /*text-align: left;*/
+}
+.nail-description {
+    text-align: left;
+    color: #070606;
+    margin-top: 1rem;
+    line-height: 1.6;
+}
+
+.nail-shapes .Nail-Shapes {
+    background-color: #9c4ce1;
+    color: #070606;
+    padding: 0.8rem 2rem;
+    font-size: 1rem;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    margin-top: 1rem; /* Add space above the button */
+    margin-bottom: 1rem;
+}
+/*hover over the button*/
+.main-section .Nail-Shapes:hover {
+    background-color: #5a1e91;
+}
+/* Flexbox setup for left and right sections */
+.nail-shapes .container {
+    display: flex;
+    height: 100vh;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+/* Left section */
+.nail-shapes .left-side {
+    width: 48%;
+    background-color: #f0f0f0; /* Your desired background color */
+    background-size: cover;
+    background-position: center;
+    height: 100%;
+    display: flex;
+    flex-direction: column; /* Stack content vertically */
+    align-items: flex-start; /* Align items to the left */
+    justify-content: flex-start;
+    align-items: center;
+    padding: 10px;
+}
+/* Right section */
+.nail-shapes .right-side {
+    width: 50%;
+    background-color: #edd3d3; /* Match left-side background */
+    height: 100%;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+}
+/* Upper images container on the right side */
+.nail-shapes .upper-images {
+    display: flex;
+    justify-content: space-between;  /* Distribute images evenly */
+    width: 100%;
+    margin-top: 2rem; /* Adjust distance from the top */
+}
+
+/* Individual image container for the upper images */
+.nail-shapes .upper-images .shape {
+    width: 100%;  /* Adjust width to fit images in one line */
+    margin: 0;
+    text-align: center;
+}
+/* Round styling for the upper images */
+.nail-shapes .upper-images .shape img {
+    width: 200px;  /* Set width for the round shape */
+    height: 200px; /* Keep height equal to width to maintain the round shape */
+    border-radius: 50%;  /* Make the image round */
+    object-fit: cover;  /* Ensure the image covers the circle without distortion */
+    transition: transform 0.3s;
+}
+
+/* Flexbox setup for left and right bottom images */
+.nail-shapes .container .left-side .bottom-images,
+.nail-shapes .container .right-side .bottom-images {
+    display: flex;
+    justify-content: space-between; /* Align images in a line */
+    gap: 10px; /* Space between the images */
+    width: 100%;
+    padding: 1rem; /* Adjust padding as needed */
+}
+
+.nail-shapes .container .left-side .bottom-images .shape,
+.nail-shapes .container .right-side .bottom-images .shape {
+    width: 50%; /* Adjust width to fit images in one line */
+    border-radius: 50%; /* Make images round */
+     /* Ensure images stay within circular borders */
+}
+
+.nail-shapes .container .left-side .bottom-images .shape img,
+.nail-shapes .container .right-side .bottom-images .shape img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Ensure images cover the container area */
+}
+
+.nail-shapes .upper-images .shape img:hover {
+    transform: scale(1.1);  /* Optional: adds a hover effect */
+}
+
+/* Image captions */
+.nail-shapes .upper-images .shape p {
+    margin-top: 0.5rem;
+    color: #333;
+    font-size: 14px;
+    font-weight: bold;
+}
+/* For bottom images on left and right, horizontally aligned */
+.nail-shapes .bottom-images {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    margin-top: 2rem; /* Adjust distance from other elements */
+}
+
+/* Individual image container within the bottom images */
+.nail-shapes .bottom-images .shape {
+    width: 48%; /* Adjust width to fit images in one line */
+    margin: 0;
+    text-align: center;
+}
+
+.nail-shapes .shape img {
+    max-width: 160px;
+    height: 100px;
+    border: 2px solid #7b2cbf;
+    border-radius: 100px;
+    transition: transform 0.3s;
+}
+
+.nail-shapes .shape img:hover {
+    transform: scale(1.1);
+}
+
+.nail-shapes .shape p {
+    margin-top: 0.5rem;
+    color: #333;
+    font-size: 16px;
+    font-weight: bold;
+}
+/* 
+
+Section 3
+
+
+*/
+.nail-colors .container {
+    display: flex;
+    width: 100%;
+    height: 100vh;
+}
+
+/* Left side styling */
+.nail-colors .left-side {
+    width: 70%;
+    background-color: #f5e1da;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 2rem;
+    text-align: center;
+}
+
+/* Styling for paragraph before the heading */
+.nail-colors .intro-text {
+    font-size: 18px;
+    font-weight: normal;
+    color: #ba1c1c;
+    margin-bottom: 10px;
+    margin-top: 10px;
+}
+
+/* Styling for the heading */
+.nail-colors .title {
+    font-size: 32px;
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+/* Styling for description */
+.nail-colors .description {
+    font-size: 18px;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    color: #070606;
+}
+
+/* Color palette styling */
+.nail-colors .color-palette {
+    display: flex;
+    gap: 15px;
+    margin-top: 1rem;
+}
+.nail-colors .color-palette1 {
+    display: flex;
+    gap: 15px;
+    margin-top: 1rem;
+}
+.nail-colors .color-palette2 {
+    display: flex;
+    gap: 15px;
+    margin-top: 1rem;
+}
+.nail-colors .color-palette3 {
+    display: flex;
+    gap: 15px;
+    margin-top: 1rem;
+}
+.nail-colors .color {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    cursor: pointer;
+    position: relative;
+    transition: transform 0.3s;
+}
+
+.nail-colors .color:hover {
+    transform: scale(1.1);
+}
+
+/* Tooltip effect for color names */
+.nail-colors .color::after {
+    content: attr(data-color);
+    position: absolute;
+    bottom: 30px;
+    left: 35%;
+    transform: translateX(-50%);
+    background: rgba(0, 0, 0, 0.7);
+    color: white;
+    padding: 5px 10px;
+    border-radius: 5px;
+    font-size: 12px;
+    opacity: 0;
+    transition: opacity 0.3s;
+}
+
+.nail-colors .color:hover::after {
+    opacity: 1;
+}
+
+/* Right side styling */
+.nail-colors .right-side {
+    width: 30%;
+    background-image: url('pics/37722aeaf38d17ec900e2366c7061712.jpg'); /* Replace with actual image */
+    background-size: cover;
+    background-position: center;
+}
+
+/*
+
+Secyion 4
+
+
+*/
+/* Nail Art Designs Page Styles */
+.nail-about {
+    text-align: center;
+    padding: 50px 20px;
+    background-color: #f8f0ff; /* Light lavender background */
+}
+
+.nail-about .container {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.nail-about .content {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+.nail-about {
+    text-align: center;
+    padding: 50px 20px;
+    background-color: #d2c0b3; /* Light lavender background */
+}
+
+.nail-about  h1{
+    font-size: 2rem;
+    text-align: center;
+    margin-bottom: 20px; /* Adds spacing between H1 and the content below */
+    color: #1b1919; /* Adjust color as needed */
+}
+.image-container img {
+    width: 350px;
+    height: auto;
+    border-radius: 2px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    transform: translateX(-35px); 
+    margin-top: 60px;
+}
+
+.text-box {
+    max-width: 400px;
+    text-align: left;
+}
+
+.text-box h2 {
+    font-size: 2rem;
+    color: #1b1919; /* Soft pinkish-purple */
+}
+
+.text-box p {
+    font-size: 1.0rem;
+    color: #4a4a4a;
+    line-height: 1.5;
+}
+.text-box .About-us {
+    background-color: #9c4ce1;
+    color: #070606;
+    padding: 0.8rem 2rem;
+    font-size: 1rem;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    margin-top: 1rem; /* Add space above the button */
+}
+  /* Social Media Icons */
+ .social-icons {
+    display: flex;
+    justify-content: flex;
+    gap: 0rem;
+  
+  }
+ .social-icon {
+    padding: 15px;
+    color: rgb(22, 20, 20);
+    font-size: 1.5rem;
+    text-decoration: none;
+  }
+ .social-icon:hover {
+    background-color: #dcdada; /* Slightly darker cream on hover */
+  }
+
+  .social-icon i {
+    margin: 0;
+  }
+  
+
+@media (max-width: 768px) {
+    .nail-art-designs .content {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .text-box {
+        text-align: center;
+    }
+}
+/*
+
+ Footer Section 
+
+
+*/
+
+footer {
+    background-color: #dfcdb5;
+    color: rgb(9, 9, 9);
+    text-align: center;
+    padding: 2rem 1rem;
+    margin-top: 0rem;
+  }
+  
+  footer p {
+    margin: 0;
+    font-size: 0.9rem;
+  }
